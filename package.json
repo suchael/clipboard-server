@@ -1,10 +1,10 @@
 {
   "name": "clipboard-server",
   "version": "1.0.0",
-  "description": "",
+  "description": "A smart, fast local clipboard and file-sharing server",
   "main": "index.js",
   "bin": {
-    "open-clipboard": "./index.js"
+    "ocb": "./index.js"
   },
   "scripts": {
     "start": "node index.js",
@@ -16,7 +16,6 @@
   "type": "commonjs",
   "dependencies": {
     "express": "^5.2.1",
-    "multer": "^2.2.0",
     "qrcode-terminal": "^0.12.0",
     "socket.io": "^4.8.3"
   },
